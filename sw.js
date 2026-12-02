@@ -1,5 +1,5 @@
-const CACHE='readlingua-v10-172';
-const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
+const CACHE='readlingua-v11-multilingual';
+const FILES=['./','./index.html','./i18n.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 const LIBS=['./lib/dict.json','./lib/pdf.min.mjs','./lib/pdf.worker.min.mjs','./lib/jszip.min.js'];
 const OCR=/(^|\.)(cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|tessdata\.projectnaptha\.com)$/;
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(async c=>{await c.addAll(FILES);await Promise.all(LIBS.map(u=>c.add(u).catch(()=>{})))}).then(()=>self.skipWaiting())));
