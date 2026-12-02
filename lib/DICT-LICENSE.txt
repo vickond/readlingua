@@ -1,0 +1,9 @@
+The data files in this package (@langle/en-ru) are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+They are derived from:
+- English Wiktionary, English entries (https://kaikki.org/dictionary/English/), extracted by wiktextract and published by kaikki.org. By the contributors to Wiktionary, listed in each page's history. License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+- Wikidata (https://www.wikidata.org/), queried through QLever (https://qlever.dev/, University of Freiburg). By the contributors to Wikidata. License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+
+Changes from the sources: entries were selected, filtered and reformatted.
