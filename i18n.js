@@ -176,6 +176,7 @@ TXT-файл|TXT file|TXT-Datei|Fichier TXT|Archivo TXT
 Нажми на слово. Для фразы — выдели её удержанием или перетаскиванием. Переводы автоматически сохраняются.|Tap a word or select a phrase to translate it.|Tippe auf ein Wort oder markiere einen Ausdruck, um ihn zu übersetzen.|Touche un mot ou sélectionne une expression pour la traduire.|Toca una palabra o selecciona una expresión para traducirla.
 Резервный голос|Backup voice|Ersatzstimme|Voix de secours|Voz alternativa
 Загрузка резервного голоса…|Loading backup voice…|Ersatzstimme wird geladen…|Chargement de la voix de secours…|Cargando voz alternativa…
+Нажми ▶ в аудиоплеере|Press ▶ in the audio player|Drücke ▶ im Audioplayer|Appuie sur ▶ dans le lecteur audio|Pulsa ▶ en el reproductor
 Читает резервный голос|Reading with backup voice|Die Ersatzstimme liest vor|Lecture avec la voix de secours|Leyendo con la voz alternativa
 Читает голос устройства|Reading with device voice|Die Gerätestimme liest vor|Lecture avec la voix de l’appareil|Leyendo con la voz del dispositivo
 Чтение завершено|Reading complete|Vorlesen abgeschlossen|Lecture terminée|Lectura terminada
