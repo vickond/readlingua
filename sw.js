@@ -1,4 +1,4 @@
-const CACHE='readlingua-v9-171';
+const CACHE='readlingua-v10-172';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 const LIBS=['./lib/dict.json','./lib/pdf.min.mjs','./lib/pdf.worker.min.mjs','./lib/jszip.min.js'];
 const OCR=/(^|\.)(cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|tessdata\.projectnaptha\.com)$/;
