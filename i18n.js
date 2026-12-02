@@ -174,6 +174,12 @@ TXT-файл|TXT file|TXT-Datei|Fichier TXT|Archivo TXT
 Начать читать →|Start reading →|Lesen beginnen →|Commencer à lire →|Empezar a leer →
 ＋ Текст|＋ Text|＋ Text|＋ Texte|＋ Texto
 Нажми на слово. Для фразы — выдели её удержанием или перетаскиванием. Переводы автоматически сохраняются.|Tap a word or select a phrase to translate it.|Tippe auf ein Wort oder markiere einen Ausdruck, um ihn zu übersetzen.|Touche un mot ou sélectionne une expression pour la traduire.|Toca una palabra o selecciona una expresión para traducirla.
+Резервный голос|Backup voice|Ersatzstimme|Voix de secours|Voz alternativa
+Загрузка резервного голоса…|Loading backup voice…|Ersatzstimme wird geladen…|Chargement de la voix de secours…|Cargando voz alternativa…
+Читает резервный голос|Reading with backup voice|Die Ersatzstimme liest vor|Lecture avec la voix de secours|Leyendo con la voz alternativa
+Читает голос устройства|Reading with device voice|Die Gerätestimme liest vor|Lecture avec la voix de l’appareil|Leyendo con la voz del dispositivo
+Чтение завершено|Reading complete|Vorlesen abgeschlossen|Lecture terminée|Lectura terminada
+Озвучивание не запустилось. Проверь звук устройства и подключение к интернету.|Could not play audio. Check your device sound and internet connection.|Audio konnte nicht abgespielt werden. Prüfe Ton und Internetverbindung.|Lecture audio impossible. Vérifie le son de l’appareil et la connexion Internet.|No se pudo reproducir el audio. Comprueba el sonido del dispositivo y la conexión a internet.
 🔊 Читать|🔊 Read aloud|🔊 Vorlesen|🔊 Lire à voix haute|🔊 Leer en voz alta
 ■ Стоп|■ Stop|■ Stopp|■ Arrêter|■ Detener
 ✎ Текст|✎ Edit text|✎ Text bearbeiten|✎ Modifier le texte|✎ Editar texto
