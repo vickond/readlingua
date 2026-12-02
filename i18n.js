@@ -246,6 +246,10 @@ Email для MyMemory (лимит 50 000 символов/сутки)|Email for 
 🔊 Контекст|🔊 Context|🔊 Kontext|🔊 Contexte|🔊 Contexto
 ＋ Сохранить|＋ Save|＋ Speichern|＋ Enregistrer|＋ Guardar
 ✓ Сохранено|✓ Saved|✓ Gespeichert|✓ Enregistré|✓ Guardado
+✓ Слово сохранено без перевода|✓ Word saved without translation|✓ Wort ohne Übersetzung gespeichert|✓ Mot enregistré sans traduction|✓ Palabra guardada sin traducción
+Сохранение…|Saving…|Wird gespeichert…|Enregistrement…|Guardando…
+В словаре|In your vocabulary|Im Wortschatz|Dans ton vocabulaire|En tu vocabulario
+Сохранение не подтверждено|Save not confirmed|Speichern nicht bestätigt|Enregistrement non confirmé|Guardado sin confirmar
 ✎ Перевод|✎ Edit translation|✎ Übersetzung bearbeiten|✎ Modifier la traduction|✎ Editar traducción
 ↻ Онлайн|↻ Translate online|↻ Online übersetzen|↻ Traduire en ligne|↻ Traducir en línea
 Перевести предложение|Translate sentence|Satz übersetzen|Traduire la phrase|Traducir oración
