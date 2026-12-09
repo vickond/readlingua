@@ -1,5 +1,6 @@
 const LANGUAGES = {en: 'English', de: 'Deutsch', fr: 'Français', es: 'Español', ru: 'Русский'};
-const OCR_LANG = {en: 'eng', de: 'deu', fr: 'fra', es: 'spa', ru: 'rus'};
+const TRANSLATION_LANGUAGES = {...LANGUAGES, 'pt-PT': 'Português', 'zh-CN': '简体中文', 'ja-JP': '日本語'};
+const OCR_LANG = {en: 'eng', de: 'deu', fr: 'fra', es: 'spa', ru: 'rus', 'pt-PT': 'por', 'zh-CN': 'chi_sim', 'ja-JP': 'jpn'};
 const EN_RU = Object.freeze({source: 'en', target: 'ru'});
 
 function isEnglishRussian(pair) {
@@ -27,7 +28,7 @@ function setLanguagePair(pair) {
 function initLanguages() {
   const interfaceSelect = $('uiLanguage');
   for (const select of [interfaceSelect, $('sourceLanguage'), $('targetLanguage')]) {
-    select.replaceChildren(...Object.entries(LANGUAGES).map(([code, name]) => new Option(name, code)));
+    select.replaceChildren(...Object.entries(select === interfaceSelect ? LANGUAGES : TRANSLATION_LANGUAGES).map(([code, name]) => new Option(name, code)));
   }
   setLanguagePair(languagePair());
   interfaceSelect.value = Object.hasOwn(LANGUAGES, state.settings.uiLanguage) ? state.settings.uiLanguage : 'en';
@@ -45,10 +46,12 @@ function initLanguages() {
   const changePair = (source, target) => {
     stopReading();
     closeLookup();
+    const sourceChanged = source !== languagePair().source;
     const pair = {source, target};
     setLanguagePair(pair);
     if (activeDoc) Object.assign(activeDoc, pair, {updated: Date.now()});
-    markSaved();
+    if (activeDoc && sourceChanged) renderReader();
+    else markSaved();
     save();
   };
   $('sourceLanguage').onchange = event => {
