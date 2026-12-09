@@ -157,7 +157,8 @@ function applyInterfaceLanguage(language) {
 }
 
 for (const row of `
-Обрезать края скриншота|Trim screenshot edges (12.5% top and bottom, 8% sides)|Bildschirmränder zuschneiden (12,5 % oben und unten, 8 % seitlich)|Rogner les bords (12,5 % en haut et en bas, 8 % sur les côtés)|Recortar bordes (12,5 % arriba y abajo, 8 % a los lados)
+Текст под заголовком или фото|Text below heading or photo|Text unter Überschrift oder Foto|Texte sous le titre ou la photo|Texto debajo del título o la foto
+Пропустить сверху (%)|Skip from top (%)|Oben überspringen (%)|Ignorer le haut (%)|Omitir desde arriba (%)
 ReadLingua — читай и запоминай|ReadLingua — Read and remember|ReadLingua — Lesen und merken|ReadLingua — Lire et retenir|ReadLingua — Lee y recuerda
 Режим скана|Scan mode|Scanmodus|Mode de numérisation|Modo de escaneo
 Авто (страница)|Auto (full page)|Auto (ganze Seite)|Auto (page entière)|Auto (página completa)
