@@ -30,7 +30,7 @@ function initLanguages() {
     select.replaceChildren(...Object.entries(LANGUAGES).map(([code, name]) => new Option(name, code)));
   }
   setLanguagePair(languagePair());
-  interfaceSelect.value = state.settings.uiLanguage || 'ru';
+  interfaceSelect.value = Object.hasOwn(LANGUAGES, state.settings.uiLanguage) ? state.settings.uiLanguage : 'en';
   applyInterfaceLanguage(interfaceSelect.value);
 
   interfaceSelect.onchange = () => {
@@ -131,6 +131,7 @@ const originalInterfaceText = new Map();
 const originalInterfaceAttributes = new Map();
 function applyInterfaceLanguage(language) {
   document.documentElement.lang = language;
+  document.title = t('ReadLingua — читай и запоминай', language);
   if (!originalInterfaceText.size) {
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
@@ -153,6 +154,13 @@ function applyInterfaceLanguage(language) {
 }
 
 for (const row of `
+ReadLingua — читай и запоминай|ReadLingua — Read and remember|ReadLingua — Lesen und merken|ReadLingua — Lire et retenir|ReadLingua — Lee y recuerda
+Режим скана|Scan mode|Scanmodus|Mode de numérisation|Modo de escaneo
+Авто (страница)|Auto (full page)|Auto (ganze Seite)|Auto (page entière)|Auto (página completa)
+Одна колонка текста|Single text column|Eine Textspalte|Une colonne de texte|Una columna de texto
+Очистить OCR|Clean up OCR text|OCR-Text bereinigen|Nettoyer le texte OCR|Limpiar texto OCR
+Вернуть исходный OCR|Undo OCR cleanup|OCR-Bereinigung rückgängig machen|Annuler le nettoyage OCR|Deshacer la limpieza OCR
+Перед сканированием обрежь поля, рамки и элементы интерфейса. Очистку можно отменить до сохранения текста.|Crop margins, borders and interface elements before scanning. You can undo cleanup before saving the text.|Schneide Ränder, Rahmen und Bedienelemente vor dem Scan ab. Die Bereinigung kann vor dem Speichern rückgängig gemacht werden.|Recadre les marges, les bordures et les éléments d’interface avant de numériser. Le nettoyage peut être annulé avant l’enregistrement.|Recorta los márgenes, los bordes y los elementos de interfaz antes de escanear. Puedes deshacer la limpieza antes de guardar el texto.
 Читай. Понимай. Запоминай.|Read. Understand. Remember.|Lesen. Verstehen. Merken.|Lire. Comprendre. Retenir.|Lee. Comprende. Recuerda.
 Переключить тему|Toggle theme|Design wechseln|Changer de thème|Cambiar tema
 Язык интерфейса|Interface language|Menüsprache|Langue de l’interface|Idioma de la interfaz
